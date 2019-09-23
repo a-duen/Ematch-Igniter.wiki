@@ -1,6 +1,7 @@
 # Menu
 * [Introduction][introduction]
 * [A Brief Description][brief]
+* [The Igniter][igniter]
 * [Off the Shelf Usage][ots]
 * [Continuity Check][cont]
 * [Warnings][warn]
@@ -8,6 +9,7 @@
 
 [introduction]: https://github.com/a-duen/Ematch-Igniter/wiki/Home
 [brief]: https://github.com/a-duen/Ematch-Igniter/wiki/A-Brief-Description
+[igniter]: https://github.com/a-duen/Ematch-Igniter/wiki/Igniter
 [ots]: https://github.com/a-duen/Ematch-Igniter/wiki/Off-the-Shelf-Usage
 [cont]: https://github.com/a-duen/Ematch-Igniter/wiki/Continuity-Check
 [warn]: https://github.com/a-duen/Ematch-Igniter/wiki/Usage-Warnings
