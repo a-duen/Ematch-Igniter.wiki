@@ -1,6 +1,6 @@
 # Menu
 * [Introduction][introduction]
-* [A Brief Overview][brief]
+* [A Brief Description][brief]
 * [Off the Shelf Usage][ots]
 * [Continuity Check][cont]
 * [Warnings][warn]
