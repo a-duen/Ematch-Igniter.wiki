@@ -1,5 +1,5 @@
 Welcome to the Ematch Igniter wiki!
-
+# E Match Igniter User’s Guide and Overview
 ## Introduction
 This user’s guide for the electronic e-match igniter created during the 2018/2019 SkyPilot avionics development program is written so future UBC Rocket teams do not need to create and validate new e-match igniter circuits.  This igniter circuit flew on SkyPilot in June, 2019.  While the main parachute failed to deploy during that flight (due to reasons unknown to the author of this paper as of August, 2019), the drogue parachute successfully deployed, and the circuit passed 100% of its pre-flight tests (~25 test fires).
 
