@@ -1,2 +1,5 @@
 ## Short Circuit Detection
 The current system is unable to detect short circuited e-matches.  This is not a major problem, as e-matches tend to fail open rather than short.  It is also quite difficult as the resistance of an ematch is relatively close to the resistance of a short circuit.
+
+## Improvements on this circuit
+This circuit was designed very late in SkyPilot’s project cycle over the course of one afternoon, so there definitely are ways in which this design can improve.  Immediate design changes like lowering the 2.2k pulldown resistor on the MOSFET gate to ~1k will more than halve the turn on/off time of the MOSFET.  More advanced changes like adding a comparator/schmitt trigger output to the optoisolator can drive the MOSFET on and off with even more gusto.  A typical drive circuit will include a dedicated gate driver IC between the optoisolator and the MOSFET gate (or even without an optoisolator).  The textbook referenced above would be invaluable in designing new gate driver circuitry (and I wish I had read those chapters before I designed this circuit).
