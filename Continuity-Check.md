@@ -9,13 +9,11 @@ The response time of the ADC check is governed by the RC constant of the branch.
 ### Threshold Checking
 The resistors in the voltage divider must satisfy the following conditions:
 
-1)  R2/(R1+R2) <= Vmicrocontroller maximum / Vbattery maximum
-
-2)  Vbatterymax / (R1+R2+Rematch)  <  I ematch no fire
+![](https://github.com/a-duen/Ematch-Igniter/blob/master/wiki%20images/Threshold%20Conditions.PNG)
 
 The expected Analog Digital Converter value of a continuous e-match can be found as follows:
 
-Expected ADC value =R2/(R1+R2+Rematch) x Vbattery x ADC Resolution / Vmicrocontroller
+![](https://github.com/a-duen/Ematch-Igniter/blob/master/wiki%20images/Expected%20ADC.PNG)
 
 There should be a buffer below the expected value to allow for variations in resistance (temperature, manufacturing, etc…) but not with so much slack that a bum ematch passes the continuity test.
 
