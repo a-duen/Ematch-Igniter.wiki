@@ -24,4 +24,4 @@ Looking at the datasheet of prospective power n-channel MOSFETs, there are a few
 
 In addition to the above in the MOSFET datasheet, read the Vgs vs Id curves (ex. below) and verify the current pass through at the Vgs you are planning to operate the MOSFET at (battery voltage in this case).
 
-// INSERT VGS VS ID CURVE HERE //
+![](https://github.com/a-duen/Ematch-Igniter/blob/master/wiki%20images/VGS%20ID.png)
