@@ -1,4 +1,4 @@
-# Menu
+## Menu
 * [Introduction][introduction]
 * [A Brief Description][brief]
 * [The Igniter][igniter]
