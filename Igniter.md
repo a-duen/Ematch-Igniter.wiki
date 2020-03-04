@@ -1,1 +1,1 @@
-I will eventually add a pic here when i figure it out
+![The Entire Igniter Circuit](https://github.com/a-duen/Ematch-Igniter/blob/master/wiki%20images/Entire%20Circuit.png)
